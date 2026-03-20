@@ -1,2 +1,3 @@
-# next-monitoring-tool-ev1t
-Automated issue comment bot repository
+# Next Monitoring Tool Ev1T
+
+Automated issue comment bot repository.
